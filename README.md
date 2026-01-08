@@ -1,5 +1,5 @@
 # Python-
-Python basics 
+
 # Python Basics 
 
 This repository contains simple Python programs for beginners.
