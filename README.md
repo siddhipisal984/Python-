@@ -1,6 +1,6 @@
 # Python-
 Python basics 
-# Python Basics Assignment
+# Python Basics 
 
 This repository contains simple Python programs for beginners.
 These programs help in understanding basic logic, data storage, and file handling in Python.
